@@ -2,7 +2,7 @@
 
 Games made by FLL Team: RoboCrabs #56774 on [DIY.org](https://diy.org) for our STEM showcase.
 
-**Play them here:** https://lugoriv.github.io/RoboCrabs-Vibe-Games/
+**Play them here:** [https://lugoriv.github.io/RoboCrabs-Vibe-Games/](https://robocrabs.github.io)
 
 ## What's in this repo
 
